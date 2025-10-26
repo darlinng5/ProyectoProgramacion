@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Wubi5ihuW9E=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Dgonzales\\Documents\\GitHub\\PrintService\\ThermalPrinter\\ThermalPrinter.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Dgonzales\\.nuget\\packages\\microsoft.win32.systemevents\\9.0.7\\microsoft.win32.systemevents.9.0.7.nupkg.sha512",
+    "C:\\Users\\Dgonzales\\.nuget\\packages\\system.drawing.common\\9.0.7\\system.drawing.common.9.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}
